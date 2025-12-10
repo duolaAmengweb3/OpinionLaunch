@@ -1,0 +1,6 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+opinion-clob-sdk>=0.4.3
+requests>=2.31.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
